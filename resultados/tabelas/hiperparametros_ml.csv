@@ -1,0 +1,5 @@
+Alvo,Modelo,Hiperparâmetros,MSE validação
+retorno,rf,"{""max_depth"": 3, ""max_features"": 0.5, ""min_samples_leaf"": 50}",1.9762619228101985
+retorno,xgb,"{""learning_rate"": 0.01, ""max_depth"": 2, ""n_estimators"": 200}",1.984567523316437
+variancia,rf,"{""max_depth"": 3, ""max_features"": 0.5, ""min_samples_leaf"": 50}",13.444748714518141
+variancia,xgb,"{""learning_rate"": 0.01, ""max_depth"": 3, ""n_estimators"": 200}",13.88316586236175

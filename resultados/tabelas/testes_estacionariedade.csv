@@ -1,0 +1,3 @@
+Série,ADF estatística,ADF p-valor,ADF valor crítico 5%,KPSS estatística,KPSS p-valor,KPSS valor crítico 5%,Conclusão
+Log do preço,-0.49049488827467097,0.8938580465030745,-2.862271067788467,8.337536521181383,0.01,0.463,Não estacionária
+Retorno logarítmico,-23.379775929125035,0.0,-2.86227088291999,0.1495541486772896,0.1,0.463,Estacionária

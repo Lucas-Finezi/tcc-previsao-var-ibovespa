@@ -1,0 +1,8 @@
+Etapa,Quantidade
+Observações baixadas,3965
+Após remover datas duplicadas,3965
+Após remover dias sem preço,3965
+Após remover preços não positivos,3965
+Dias sem pregão removidos (29/12/2017),1
+"Dias com volume zero mantidos, pois os preços são válidos",45
+Retornos diários na amostra final,3963
